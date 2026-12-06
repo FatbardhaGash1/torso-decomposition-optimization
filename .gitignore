@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+results/raw_data/*
+results/tables/*
+results/graphs/*
+!results/**/.gitkeep
+data/*.gr
+!data/.gitkeep
+*.egg-info/
