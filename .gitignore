@@ -1,11 +1,28 @@
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Testing and type checking
 .pytest_cache/
-results/raw_data/*
-results/tables/*
-results/graphs/*
-!results/**/.gitkeep
-data/*.gr
-!data/.gitkeep
-*.egg-info/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
