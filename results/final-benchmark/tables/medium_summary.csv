@@ -1,0 +1,4 @@
+algo,runs,budget,budget_exact_runs,evals_min,evals_max,hv_mean,hv_std,hv_min,hv_max,front_mean,time_mean_s,peak_mb_mean
+random,5,100,5,100,100,0.625125,0.015171,0.602036,0.647596,725.2,77.65,
+nsga2,5,100,5,100,100,0.625736,0.017827,0.603853,0.645775,723.8,78.282,
+hybrid,5,100,5,100,100,0.820203,0.001861,0.817802,0.823306,281,69.075,
